@@ -1,0 +1,7 @@
+time_s,current_a,profile_note
+0,0.8,synthetic baseline segment
+600,0.8,synthetic baseline segment
+1200,0.8,synthetic baseline segment
+1800,1.6,synthetic higher-load segment
+2400,1.6,synthetic higher-load segment
+3000,1.6,synthetic higher-load segment
